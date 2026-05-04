@@ -1,0 +1,91 @@
+.landlord-container {
+  @apply flex h-screen bg-slate-900 text-slate-300 selection:bg-indigo-500 selection:text-white;
+}
+
+.sidebar {
+  @apply w-72 glass-dark flex flex-col relative z-20;
+}
+
+.sidebar-header {
+  @apply p-6 flex items-center space-x-3 border-b border-slate-700/50;
+}
+
+.sidebar-icon-container {
+  @apply w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-indigo-500/20;
+}
+
+.sidebar-title {
+  @apply text-xl font-bold text-white;
+}
+
+.sidebar-subtitle {
+  @apply text-xs text-indigo-400 font-medium tracking-wide uppercase;
+}
+
+.user-profile {
+  @apply flex items-center space-x-3 mb-8 p-4 bg-slate-800/50 rounded-xl border border-slate-700/50;
+}
+
+.user-avatar {
+  @apply w-10 h-10 rounded-full bg-gradient-to-r from-indigo-500 to-purple-500 flex items-center justify-center text-white font-bold;
+}
+
+.nav-button {
+  @apply flex items-center w-full p-3 space-x-3 rounded-xl transition-all duration-300 text-slate-400 hover:bg-slate-800;
+}
+
+.nav-button-active {
+  @apply flex items-center w-full p-3 space-x-3 rounded-xl transition-all duration-300 bg-gradient-to-r from-indigo-600/20 to-purple-600/20 text-indigo-300 border border-indigo-500/30;
+}
+
+.logout-button {
+  @apply flex items-center w-full p-3 space-x-3 text-rose-400 rounded-xl hover:bg-rose-500/10 transition-colors;
+}
+
+.main-content {
+  @apply flex-1 overflow-y-auto relative;
+}
+
+.decorative-bg-1 {
+  @apply fixed top-[-20%] right-[-10%] w-[50vw] h-[50vw] bg-indigo-900 rounded-full mix-blend-screen filter blur-[100px] opacity-20 pointer-events-none;
+}
+
+.decorative-bg-2 {
+  @apply fixed bottom-[-20%] left-[10%] w-[40vw] h-[40vw] bg-purple-900 rounded-full mix-blend-screen filter blur-[100px] opacity-20 pointer-events-none;
+}
+
+.content-wrapper {
+  @apply p-10 max-w-6xl mx-auto relative z-10 animate-fade-in-up;
+}
+
+.page-title {
+  @apply text-3xl font-bold text-white;
+}
+
+.page-subtitle {
+  @apply text-slate-400 mt-1;
+}
+
+.room-card {
+  @apply glass-dark p-6 rounded-2xl card-hover group relative overflow-hidden;
+}
+
+.table-container {
+  @apply glass-dark rounded-2xl overflow-hidden;
+}
+
+.dashboard-table {
+  @apply w-full text-left border-collapse;
+}
+
+.dashboard-th {
+  @apply p-5 font-semibold text-slate-300 bg-slate-800/80 border-b border-slate-700;
+}
+
+.dashboard-td {
+  @apply p-5 hover:bg-slate-800/30 transition-colors border-b border-slate-700/50;
+}
+
+.report-card {
+  @apply glass-dark p-8 rounded-2xl border-t-4 border-indigo-500 relative overflow-hidden;
+}

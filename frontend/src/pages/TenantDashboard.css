@@ -1,0 +1,79 @@
+.tenant-container {
+  @apply flex h-screen bg-slate-50;
+}
+
+.tenant-sidebar {
+  @apply w-72 bg-white border-r border-slate-200 flex flex-col shadow-sm;
+}
+
+.tenant-sidebar-header {
+  @apply p-6 flex items-center space-x-3 border-b border-slate-100;
+}
+
+.tenant-sidebar-icon-container {
+  @apply w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-indigo-200;
+}
+
+.tenant-sidebar-title {
+  @apply text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-purple-600;
+}
+
+.tenant-sidebar-subtitle {
+  @apply text-xs text-slate-500 font-medium;
+}
+
+.tenant-user-profile {
+  @apply flex items-center space-x-3 mb-8 p-4 bg-slate-50 rounded-xl border border-slate-100;
+}
+
+.tenant-user-avatar {
+  @apply w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-600;
+}
+
+.tenant-nav-button {
+  @apply flex items-center justify-between w-full p-3 rounded-xl transition-all duration-200 text-slate-600 hover:bg-slate-50;
+}
+
+.tenant-nav-button-active {
+  @apply flex items-center justify-between w-full p-3 rounded-xl transition-all duration-200 bg-indigo-50 text-indigo-700 font-semibold shadow-sm;
+}
+
+.tenant-logout-button {
+  @apply flex items-center w-full p-3 space-x-3 text-red-600 rounded-xl hover:bg-red-50 transition-colors;
+}
+
+.tenant-main-content {
+  @apply flex-1 overflow-y-auto;
+}
+
+.tenant-content-wrapper {
+  @apply p-10 max-w-5xl mx-auto animate-fade-in-up;
+}
+
+.tenant-page-title {
+  @apply text-3xl font-bold text-slate-800;
+}
+
+.tenant-page-subtitle {
+  @apply text-slate-500 mt-1;
+}
+
+.tenant-room-card {
+  @apply glass p-8 rounded-2xl border border-slate-200/60 relative overflow-hidden group;
+}
+
+.tenant-room-bg {
+  @apply absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-indigo-100 to-purple-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 group-hover:scale-110 transition-transform duration-700 -mr-20 -mt-20;
+}
+
+.tenant-contact-card {
+  @apply mt-8 md:mt-0 p-6 bg-slate-50 rounded-xl border border-slate-100 min-w-[250px];
+}
+
+.tenant-bill-card {
+  @apply glass p-6 rounded-2xl border border-slate-200/60 card-hover flex flex-col md:flex-row md:items-center justify-between;
+}
+
+.tenant-empty-card {
+  @apply p-12 text-center bg-white rounded-2xl border border-dashed border-slate-300;
+}
